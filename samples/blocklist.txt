@@ -1,0 +1,4 @@
+# known bad (demo)
+198.51.100.7
+mail-secure-pay.example
+203.0.113.50

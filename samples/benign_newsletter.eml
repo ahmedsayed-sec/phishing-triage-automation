@@ -1,0 +1,10 @@
+From: "Example News" <news@example.org>
+To: reader@corp.example
+Subject: Your weekly digest
+Date: Fri, 27 Nov 2026 07:00:00 +0000
+Received: from mail.example.org (mail.example.org [192.0.2.10]) by mx.corp.example; Fri, 27 Nov 2026 07:00:01 +0000
+Authentication-Results: mx.corp.example; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body><p>Top stories this week.</p><p><a href="https://example.org/digest">https://example.org/digest</a></p></body></html>

@@ -1,0 +1,27 @@
+From: "Accounts Payable <billing@trusted-vendor.com>" <noreply@mail-secure-pay.example>
+To: victim@corp.example
+Reply-To: collections@payments-desk.example
+Return-Path: <bounce@mail-secure-pay.example>
+Subject: URGENT: Final notice - payment failed, verify your account
+Date: Fri, 27 Nov 2026 09:15:00 +0000
+Message-ID: <abc123@mail-secure-pay.example>
+Received: from unknown (HELO mail-secure-pay.example) ([203.0.113.50]) by mx.corp.example; Fri, 27 Nov 2026 09:15:01 +0000
+Authentication-Results: mx.corp.example; spf=fail smtp.mailfrom=mail-secure-pay.example; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY"
+
+--BOUNDARY
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Your payment failed. Your account will be suspended within 24 hours.</p>
+<p><a href="http://198.51.100.7/login/verify.php">https://portal.trusted-vendor.com/verify</a></p>
+<p>Or use this link: http://bit.ly/3fakeLink</p>
+</body></html>
+--BOUNDARY
+Content-Type: application/octet-stream; name="Invoice_2026.pdf.exe"
+Content-Disposition: attachment; filename="Invoice_2026.pdf.exe"
+Content-Transfer-Encoding: base64
+
+VGhpcyBpcyBhIGhhcm1sZXNzIHRlc3QgZmlsZSBmb3IgdGhlIHBoaXNoaW5nIHRyaWFnZSBkZW1vLg==
+--BOUNDARY--
